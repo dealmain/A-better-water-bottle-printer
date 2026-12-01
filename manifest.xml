@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Manifest>
+  <ID>dafeiyu.bottle_printer_6000</ID>
+  <Name>6000ml 桶装水打印（大肥鱼版）</Name>
+  <Author>大肥鱼</Author>
+  <ModVersion>1.0.0</ModVersion>
+  <Description>给水瓶打印机（Bottle Printer）增加一个“打印桶装水”按钮。每次打印消耗 30 kJ 电池能量，输出游戏原版 6000ml 桶装水物品（water_jug，使用 Items/water_container4 的 xl 模型，空瓶可在饮水处灌装）。</Description>
+  <GameVersions>
+    <Version>0.46D</Version>
+  </GameVersions>
+  <Prerequisites />
+  <Assemblies>
+    <Assembly>BottlePrinter6000.dll</Assembly>
+  </Assemblies>
+  <Capabilities />
+</Manifest>
