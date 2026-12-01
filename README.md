@@ -14,7 +14,8 @@
 1. 在releases分栏点击“ 桶装水打印，下载A_better_water_bottle_printer.zip ”
 2. 下载Assets分栏里的第一个文件A_better_water_bottle_printer.zip
 3. 如下图所示打开本地文件<img width="1146" height="655" alt="image" src="https://github.com/user-attachments/assets/7a869a31-cb1d-4aae-a59a-047eac6a4aed" />
-4. 打开Mods文件夹，将A_better_water_bottle_printer.zip解压在此处<img width="220" height="25" alt="image" src="https://github.com/user-attachments/assets/62c53c94-eb12-4e22-a629-b278fbf8c359" />
+4. 打开Mods文件夹，将A_better_water_bottle_printer.zip解压在此处，解压后的文件应当是这样的<img width="533" height="89" alt="image" src="https://github.com/user-attachments/assets/406e07c2-8a23-4e0d-a448-d36d441ce1f9" />
+
 
 
 1. 启动游戏，在「模组」菜单启用 **6000ml 桶装水打印（大肥鱼版）**，按提示“审核并启用”，然后重启游戏。
